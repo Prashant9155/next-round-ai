@@ -1,21 +1,42 @@
 # NextRound AI
 
-AI-powered interview preparation platform built with modern scalable frontend architecture, reusable UI systems, and production-grade engineering practices.
+AI-powered interview preparation platform built using scalable SaaS frontend architecture, reusable UI systems, and production-grade engineering practices.
 
 ---
 
 # Project Vision
 
-NextRound AI is designed to help developers prepare for technical interviews through:
+NextRound AI helps developers prepare for technical interviews through:
 
 - AI-powered mock interviews
 - frontend/backend interview preparation
 - coding practice workflows
 - personalized interview feedback
-- dashboard analytics
+- interview analytics
+- resume analysis
+- communication improvement
 - real-world interview simulations
 
 The goal is to build a scalable SaaS-style platform using modern frontend engineering architecture and production-ready development practices.
+
+---
+
+# Current Product Direction
+
+NextRound AI follows a modern AI SaaS product approach inspired by:
+
+- Vercel
+- Linear
+- Perplexity
+- OpenAI
+- Notion
+
+Current focus:
+- premium responsive UI
+- scalable frontend architecture
+- modular component system
+- reusable design patterns
+- ATS-worthy engineering practices
 
 ---
 
@@ -41,6 +62,22 @@ The goal is to build a scalable SaaS-style platform using modern frontend engine
 
 ---
 
+# Frontend Architecture
+
+## Monorepo Architecture
+
+The project uses Turborepo-based monorepo architecture.
+
+Benefits:
+- scalable project structure
+- reusable shared packages
+- independent app management
+- optimized builds
+- future backend scalability
+- shared UI libraries
+
+---
+
 # Current Project Structure
 
 ```txt
@@ -50,15 +87,42 @@ next-round-ai/
 │   └── web/
 │       ├── src/
 │       │   ├── app/
+│       │   │   └── page.tsx
+│       │   │
 │       │   ├── components/
 │       │   │   ├── common/
-│       │   │   ├── interview/
+│       │   │   │   ├── container.tsx
+│       │   │   │   │
+│       │   │   │   ├── navbar/
+│       │   │   │   │   ├── navbar.tsx
+│       │   │   │   │   ├── nav-links.tsx
+│       │   │   │   │   └── mobile-menu.tsx
+│       │   │   │   │
+│       │   │   │   └── footer/
+│       │   │   │       └── footer.tsx
+│       │   │   │
+│       │   │   ├── home/
+│       │   │   │   ├── hero-section.tsx
+│       │   │   │   ├── features-section.tsx
+│       │   │   │   └── feature-card.tsx
+│       │   │   │
+│       │   │   ├── pricing/
+│       │   │   │   ├── pricing-section.tsx
+│       │   │   │   └── pricing-card.tsx
+│       │   │   │
 │       │   │   └── ui/
+│       │   │       └── button.tsx
+│       │   │
 │       │   ├── constants/
+│       │   │   ├── features.ts
+│       │   │   ├── pricing.ts
+│       │   │   └── navigation.ts
+│       │   │
 │       │   ├── features/
 │       │   │   ├── auth/
 │       │   │   ├── dashboard/
 │       │   │   └── interview/
+│       │   │
 │       │   ├── hooks/
 │       │   ├── lib/
 │       │   ├── services/
@@ -81,120 +145,243 @@ next-round-ai/
 
 ---
 
-# Frontend Architecture Decisions
+# Landing Page Architecture
 
-## Monorepo Architecture
+Current homepage structure:
 
-The project uses Turborepo-based monorepo architecture for scalability and maintainability.
+```tsx
+<>
+  <Navbar />
+  <HeroSection />
+  <FeaturesSection />
+  <PricingSection />
+  <Footer />
+</>
+```
 
-Benefits:
-- scalable code organization
-- reusable shared packages
-- independent app management
-- future backend/API expansion
-- shared UI libraries
-- optimized builds and caching
+This follows modern SaaS product landing architecture.
 
 ---
 
-## Feature-Based Structure
+# Implemented Components
 
-Frontend is organized using feature-driven architecture.
+## Shared Components
 
-Example:
-```txt
-features/
-  auth/
-  dashboard/
-  interview/
-```
+### Container
+Reusable responsive layout wrapper.
 
-Benefits:
-- scalable large application structure
-- easier maintenance
-- separation of concerns
-- modular frontend development
+Features:
+- centralized layout spacing
+- responsive padding
+- max-width management
 
 ---
 
-## Reusable UI System
+### Button Component
 
-Reusable UI components are placed inside:
+Reusable variant-based button system.
 
-```txt
-src/components/ui
-```
+Current variants:
+- primary
+- secondary
 
-Current reusable components:
-- Button component with variants
-
-Concepts implemented:
-- reusable component architecture
-- variant-based UI patterns
+Features:
 - centralized styling
-- scalable design systems
+- reusable UI logic
+- scalable design system direction
 
 ---
 
-# Tailwind CSS Setup
+# Navbar System
 
-Stable production setup:
+Implemented:
+- responsive navbar
+- modular navigation architecture
+- reusable navigation links
+- mobile menu placeholder
+- sticky glassmorphism navbar
+- premium SaaS navigation styling
+
+Architecture:
 
 ```txt
-Tailwind CSS v3.4.19
+components/common/navbar/
 ```
 
-Reason:
-- better ecosystem stability
-- shadcn compatibility
-- stable Next.js integration
-- predictable configuration
+Contains:
+- navbar.tsx
+- nav-links.tsx
+- mobile-menu.tsx
 
 ---
 
-# shadcn/ui Setup
+# Hero Section
 
-Configured using:
-- Radix UI
-- Lucide icons
-- Geist design preset
+Implemented:
+- responsive typography
+- gradient glow effects
+- grid overlay background
+- AI SaaS visual design
+- premium landing layout
+- mock interview preview UI
+- floating information cards
+- CTA section
+- statistics section
 
-Purpose:
-- scalable component system
-- accessibility-first UI
-- modern SaaS styling architecture
+Key UI concepts:
+- glassmorphism
+- blur gradients
+- visual depth
+- responsive layout grids
+- SaaS hero architecture
+
+---
+
+# Features Section
+
+Implemented:
+- modular card architecture
+- reusable feature cards
+- responsive feature grid
+- icon-driven UI
+- hover animations
+- scalable section structure
+
+Architecture:
+- constants-driven rendering
+- reusable card system
+- Lucide icon integration
+
+---
+
+# Pricing Section
+
+Implemented:
+- freemium SaaS pricing model
+- reusable pricing cards
+- highlighted premium plan
+- responsive pricing layout
+- scalable pricing architecture
+
+Current plans:
+- Free Plan
+- Pro Plan (Coming Soon)
+
+---
+
+# Footer
+
+Implemented:
+- responsive footer layout
+- product/company/resources sections
+- reusable navigation links
+- SaaS-style footer structure
+
+---
+
+# Responsive Design Strategy
+
+The project follows:
+
+```txt
+Mobile-First Responsive Architecture
+```
+
+Implemented concepts:
+- responsive typography scaling
+- responsive grid layouts
+- responsive spacing system
+- responsive flex layouts
+- mobile-safe CTA patterns
+- scalable layout containers
+
+---
+
+# UI/UX Design Direction
+
+Current design language:
+- premium AI SaaS aesthetic
+- dark modern interface
+- subtle glow effects
+- clean typography hierarchy
+- minimalistic layout approach
+- glassmorphism styling
+- performance-friendly visual effects
+
+---
+
+# Engineering Principles Followed
+
+## 1. Modular Architecture
+
+Components are separated by:
+- responsibility
+- feature
+- reusability
+
+---
+
+## 2. Reusable UI Systems
+
+Reusable UI primitives:
+- Button
+- Container
+- Cards
+- Navigation
+
+---
+
+## 3. Constants-Driven Rendering
+
+Data is separated from UI:
+
+```txt
+constants/
+```
+
+Benefits:
+- scalability
+- maintainability
+- easier API integration later
+
+---
+
+## 4. Component Composition
+
+Pages act as orchestrators instead of giant UI files.
+
+Benefits:
+- maintainability
+- scalable frontend architecture
+- cleaner debugging
+- easier collaboration
 
 ---
 
 # Important Engineering Learnings
 
-## 1. Ecosystem Stability Matters
+## Ecosystem Stability
 
-Initial setup issues occurred because:
+Initial compatibility issues occurred with:
 - Next.js 16
 - Tailwind CSS v4
 - Turbopack
 - shadcn ecosystem
 
-had compatibility conflicts.
+Final stable stack:
 
-Final stable decision:
 ```txt
-Next.js 15 + React 18 + Tailwind v3
+Next.js 15 + React 18 + Tailwind CSS v3
 ```
 
 ---
 
-## 2. ESM vs CommonJS Configuration
+## ESM vs CommonJS Issue
 
-Issue faced:
+Issue:
 ```txt
 module is not defined in ES module scope
 ```
-
-Cause:
-- project used `"type": "module"`
-- PostCSS config used CommonJS syntax
 
 Fix:
 ```txt
@@ -203,45 +390,92 @@ postcss.config.js → postcss.config.cjs
 
 ---
 
-## 3. Monorepo Dependency Management
+## Monorepo Dependency Management
 
-Dependencies should be installed inside:
+Dependencies should primarily be installed inside:
+
 ```txt
 apps/web
 ```
 
 instead of always installing at workspace root.
 
-This improves:
-- package isolation
-- app maintainability
-- dependency clarity
+---
+
+# Current Features Completed
+
+## Landing Page
+- Responsive Navbar
+- Premium Hero Section
+- Features Section
+- Pricing Section
+- Footer
 
 ---
 
-# Current Functionality
+## UI System
+- Reusable Button Component
+- Layout Container System
+- Card-Based Architecture
+- Responsive Typography
+- Responsive Spacing System
 
-Implemented:
-- scalable folder structure
-- Tailwind CSS integration
-- reusable Button component
-- variant-based component system
-- TypeScript path aliases
-- monorepo workspace setup
-- shadcn/ui integration
-- production-ready frontend foundation
+---
+
+## Frontend Engineering
+- Modular Architecture
+- Feature-Based Structure
+- Constants-Driven Rendering
+- Component Composition
+- Responsive Design System
+
+---
+
+# Upcoming Features
+
+## Frontend
+- Dashboard Layout
+- Sidebar Navigation
+- Authentication Pages
+- Protected Routes
+- Theme System
+- Testimonials Section
+- FAQ Section
+
+---
+
+## Backend
+- Authentication APIs
+- Interview Session APIs
+- AI Workflow APIs
+- User Analytics
+- Progress Tracking
+
+---
+
+## AI Features
+- AI Mock Interviewer
+- Resume Analysis
+- AI Feedback Engine
+- Communication Analysis
+- Question Generation
+- AI Scoring System
+
+---
+
+# Long-Term Engineering Goals
+
+- production-grade SaaS architecture
+- scalable frontend system design
+- reusable UI component library
+- AI-powered interview workflows
+- optimized developer experience
+- ATS-worthy engineering practices
+- real-world frontend architecture
 
 ---
 
 # Development Commands
-
-## Run Frontend
-
-```bash
-pnpm dev
-```
-
----
 
 ## Install Dependencies
 
@@ -251,53 +485,19 @@ pnpm install
 
 ---
 
+## Run Frontend
+
+```bash
+pnpm dev
+```
+
+---
+
 ## Run Inside Frontend App
 
 ```bash
 cd apps/web
 ```
-
----
-
-# Upcoming Features
-
-## Frontend
-- Landing page architecture
-- Navbar
-- Hero section
-- Dashboard UI
-- Authentication pages
-- Theme system
-- Responsive layouts
-
----
-
-## Backend
-- Authentication APIs
-- Interview session APIs
-- AI workflow integration
-- User analytics
-- Progress tracking
-
----
-
-## AI Features
-- AI mock interviewer
-- Resume analysis
-- Interview feedback engine
-- Question generation
-- AI scoring system
-
----
-
-# Long-Term Engineering Goals
-
-- production-grade SaaS architecture
-- scalable frontend system design
-- reusable UI component library
-- optimized developer experience
-- ATS-worthy engineering practices
-- interview-oriented architecture decisions
 
 ---
 
