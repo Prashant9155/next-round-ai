@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Container from "../container";
+import { NAV_LINKS } from "@/constants/navigation";
 
 const Footer = () => {
   return (
@@ -33,26 +34,15 @@ const Footer = () => {
               </h3>
 
               <div className="mt-4 flex flex-col gap-3">
-                <Link
-                  href="#"
-                  className="text-sm text-slate-400 transition hover:text-white"
-                >
-                  Features
-                </Link>
-
-                <Link
-                  href="#"
-                  className="text-sm text-slate-400 transition hover:text-white"
-                >
-                  Dashboard
-                </Link>
-
-                <Link
-                  href="#"
-                  className="text-sm text-slate-400 transition hover:text-white"
-                >
-                  Pricing
-                </Link>
+                {NAV_LINKS.map((link) => (
+                  <Link
+                    key={link.label}
+                    href={link.href}
+                    className="text-sm text-slate-400 transition hover:text-white"
+                  >
+                    {link.label}
+                  </Link>
+                ))}
               </div>
             </div>
 

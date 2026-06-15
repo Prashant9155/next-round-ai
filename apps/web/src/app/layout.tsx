@@ -1,5 +1,6 @@
 // @ts-ignore: side-effect import of CSS globals
 import "./globals.css";
+import ReduxProvider from "@/stores/provider";
 
 export const metadata = {
   title: "NextRound AI",
@@ -13,7 +14,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <ReduxProvider>{children}</ReduxProvider>
+      </body>
     </html>
   );
 }

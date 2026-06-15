@@ -24,10 +24,14 @@ const Navbar = () => {
           <NavLinks />
 
           {/* Right Actions */}
-          <div className="hidden items-center gap-4 md:flex">
-            <Button title="Login" variant="secondary" />
+          <div className="flex flex-col gap-4 sm:flex-row">
+            <Link href="/signup">
+              <Button title="Get Started" />
+            </Link>
 
-            <Button title="Get Started" variant="primary" />
+            <Link href="/login">
+              <Button title="Login" variant="secondary" />
+            </Link>
           </div>
 
           {/* Mobile Menu */}

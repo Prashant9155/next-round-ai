@@ -4,7 +4,7 @@ import { FEATURES } from "@/constants/features";
 
 const FeaturesSection = () => {
   return (
-    <section className="relative overflow-hidden bg-slate-950 py-20 text-white sm:py-24">
+    <section id="features" className="relative overflow-hidden bg-slate-950 py-20 text-white sm:py-24">
       {/* Background Glow */}
       <div className="absolute left-1/2 top-0 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-blue-500/10 blur-3xl" />
 

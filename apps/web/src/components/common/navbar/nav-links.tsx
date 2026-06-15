@@ -8,7 +8,7 @@ const NavLinks = () => {
         <Link
           key={link.label}
           href={link.href}
-          className="relative text-sm font-medium text-slate-300 transition-colors duration-300 hover:text-white"
+          className="group relative text-sm font-medium text-slate-300 transition-colors duration-300 hover:text-white"
         >
           {link.label}
 

@@ -1,14 +1,14 @@
 export const NAV_LINKS = [
   {
     label: "Features",
-    href: "#",
+    href: "#features",
   },
   {
     label: "Dashboard",
-    href: "#",
+    href: "#dashboard",
   },
   {
     label: "Pricing",
-    href: "#",
+    href: "#pricing",
   },
 ];

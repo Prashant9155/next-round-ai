@@ -1,64 +1,234 @@
 # NextRound AI
 
-AI-powered interview preparation platform built using scalable SaaS frontend architecture, reusable UI systems, and production-grade engineering practices.
+AI-powered interview preparation SaaS platform built using scalable frontend architecture, modular dashboard systems, Redux Toolkit state management, AI workflow simulations, and production-grade engineering practices.
 
 ---
 
 # Project Vision
 
-NextRound AI helps developers prepare for technical interviews through:
+NextRound AI is designed to help developers prepare for technical interviews using AI-driven workflows and interactive preparation systems.
 
-- AI-powered mock interviews
-- frontend/backend interview preparation
-- coding practice workflows
-- personalized interview feedback
-- interview analytics
-- resume analysis
-- communication improvement
-- real-world interview simulations
+The platform focuses on:
 
-The goal is to build a scalable SaaS-style platform using modern frontend engineering architecture and production-ready development practices.
+* AI-powered mock interviews
+* frontend/backend interview preparation
+* coding practice workflows
+* AI-generated feedback systems
+* interview analytics visualization
+* resume ATS analysis
+* communication improvement
+* real-world SaaS interview simulations
+
+The long-term goal is to build a production-grade AI SaaS ecosystem using scalable frontend architecture and enterprise engineering principles.
 
 ---
 
-# Current Product Direction
+# Product Philosophy
 
-NextRound AI follows a modern AI SaaS product approach inspired by:
+NextRound AI follows modern AI SaaS product principles inspired by:
 
-- Vercel
-- Linear
-- Perplexity
-- OpenAI
-- Notion
+* Linear
+* Vercel
+* OpenAI
+* Perplexity
+* Notion
 
-Current focus:
-- premium responsive UI
-- scalable frontend architecture
-- modular component system
-- reusable design patterns
-- ATS-worthy engineering practices
+Core product direction:
+
+* premium SaaS UX
+* scalable architecture
+* reusable UI systems
+* AI workflow simulation
+* enterprise frontend practices
+* modular engineering architecture
+* ATS-worthy project structure
+* real-world SaaS engineering patterns
 
 ---
 
 # Tech Stack
 
-## Frontend
+## Frontend Core
 
-- Next.js 15
-- React 18
-- TypeScript
-- Tailwind CSS v3
-- shadcn/ui
-- Lucide React Icons
+* Next.js 15
+* React 18
+* TypeScript
+* Tailwind CSS v3
+* Redux Toolkit (RTK)
+* React Redux
+* Recharts
+* Lucide React
+* shadcn/ui
 
 ---
 
-## Monorepo & Tooling
+# Monorepo & Tooling
 
-- Turborepo
-- pnpm workspace
-- ESLint
-- PostCSS
+* Turborepo
+* pnpm workspace
+* ESLint
+* PostCSS
+* TypeScript Path Aliases
+
+---
+
+# Architecture Philosophy
+
+The project follows:
+
+```txt
+Feature-Driven SaaS Frontend Architecture
+```
+
+Key concepts:
+
+* modular architecture
+* domain-driven frontend structure
+* scalable dashboard systems
+* reusable UI primitives
+* centralized state management
+* component composition
+* route-based application shell
+* API-ready architecture
+* mobile-first responsive design
+
+---
+
+# Current Product Capabilities
+
+## Landing Experience
+
+Implemented:
+
+* premium responsive landing page
+* AI SaaS hero section
+* smooth-scroll navigation
+* mobile navigation system
+* dashboard preview section
+* pricing section
+* reusable footer architecture
+
+---
+
+## Authentication System
+
+Implemented:
+
+* Login flow
+* Signup flow
+* Redux authentication
+* Persistent authentication
+* Protected dashboard routes
+* Logout functionality
+* Session persistence using localStorage
+* Route-based auth protection
+
+---
+
+## Dashboard System
+
+Implemented:
+
+* SaaS dashboard shell
+* fixed sidebar
+* sticky dashboard topbar
+* responsive mobile sidebar
+* active route highlighting
+* reusable dashboard widgets
+* analytics overview
+* chart visualization system
+* nested dashboard routing
+
+---
+
+## Coding Practice Module
+
+Implemented:
+
+* coding stats
+* solved problems UI
+* difficulty indicators
+* coding workflow simulation
+* progress visualization
+* reusable problem cards
+
+---
+
+## AI Interview Workflow
+
+Implemented:
+
+* interview category selection
+* dynamic interview routing
+* interview session system
+* timer-based workflow
+* dynamic question progression
+* interview completion flow
+* multi-step interview architecture
+* AI interview simulation UI
+
+---
+
+## AI Feedback Engine
+
+Implemented:
+
+* technical score cards
+* communication score analysis
+* AI readiness score
+* strengths analysis
+* improvement suggestions
+* reusable feedback architecture
+
+---
+
+## Resume Analyzer
+
+Implemented:
+
+* resume upload UI
+* ATS score visualization
+* keyword match score
+* resume strength analysis
+* AI resume suggestions
+* upload workflow architecture
+
+---
+
+## Analytics & Visualization
+
+Implemented:
+
+* performance charts
+* weekly activity charts
+* analytics overview dashboard
+* chart-based dashboard experience
+* Recharts integration
+* interview readiness visualization
+
+---
+
+# Current SaaS Workflow
+
+```txt
+Landing Page
+   ↓
+Signup/Login
+   ↓
+Protected Dashboard
+   ↓
+Coding Practice
+   ↓
+AI Interview Session
+   ↓
+Dynamic Question Workflow
+   ↓
+Interview Completion
+   ↓
+AI Feedback Report
+   ↓
+Resume Analysis
+```
 
 ---
 
@@ -69,64 +239,75 @@ Current focus:
 The project uses Turborepo-based monorepo architecture.
 
 Benefits:
-- scalable project structure
-- reusable shared packages
-- independent app management
-- optimized builds
-- future backend scalability
-- shared UI libraries
+
+* scalable frontend ecosystem
+* independent applications
+* future backend scalability
+* shared UI systems
+* optimized builds
+* scalable package management
 
 ---
 
-# Current Project Structure
+# Current Folder Structure
 
 ```txt
 next-round-ai/
 │
 ├── apps/
 │   └── web/
+│       │
 │       ├── src/
+│       │   │
 │       │   ├── app/
+│       │   │   │
+│       │   │   ├── (auth)/
+│       │   │   │   ├── login/
+│       │   │   │   └── signup/
+│       │   │   │
+│       │   │   ├── dashboard/
+│       │   │   │   ├── analytics/
+│       │   │   │   ├── coding/
+│       │   │   │   ├── feedback/
+│       │   │   │   ├── interviews/
+│       │   │   │   │   └── session/
+│       │   │   │   ├── resume/
+│       │   │   │   ├── settings/
+│       │   │   │   ├── layout.tsx
+│       │   │   │   └── page.tsx
+│       │   │   │
+│       │   │   ├── globals.css
+│       │   │   ├── layout.tsx
 │       │   │   └── page.tsx
 │       │   │
 │       │   ├── components/
+│       │   │   │
 │       │   │   ├── common/
-│       │   │   │   ├── container.tsx
-│       │   │   │   │
-│       │   │   │   ├── navbar/
-│       │   │   │   │   ├── navbar.tsx
-│       │   │   │   │   ├── nav-links.tsx
-│       │   │   │   │   └── mobile-menu.tsx
-│       │   │   │   │
-│       │   │   │   └── footer/
-│       │   │   │       └── footer.tsx
-│       │   │   │
 │       │   │   ├── home/
-│       │   │   │   ├── hero-section.tsx
-│       │   │   │   ├── features-section.tsx
-│       │   │   │   └── feature-card.tsx
-│       │   │   │
+│       │   │   ├── auth/
 │       │   │   ├── pricing/
-│       │   │   │   ├── pricing-section.tsx
-│       │   │   │   └── pricing-card.tsx
+│       │   │   ├── dashboard-preview/
+│       │   │   ├── dashboard/
+│       │   │   │   ├── analytics/
+│       │   │   │   ├── coding/
+│       │   │   │   ├── feedback/
+│       │   │   │   ├── interview/
+│       │   │   │   ├── layout/
+│       │   │   │   └── resume/
 │       │   │   │
 │       │   │   └── ui/
-│       │   │       └── button.tsx
 │       │   │
 │       │   ├── constants/
-│       │   │   ├── features.ts
-│       │   │   ├── pricing.ts
-│       │   │   └── navigation.ts
-│       │   │
-│       │   ├── features/
-│       │   │   ├── auth/
-│       │   │   ├── dashboard/
-│       │   │   └── interview/
-│       │   │
 │       │   ├── hooks/
-│       │   ├── lib/
 │       │   ├── services/
-│       │   ├── store/
+│       │   ├── stores/
+│       │   │   ├── features/
+│       │   │   │   └── auth/
+│       │   │   ├── hooks.ts
+│       │   │   ├── provider.tsx
+│       │   │   └── store.ts
+│       │   │
+│       │   ├── lib/
 │       │   ├── styles/
 │       │   ├── types/
 │       │   └── utils/
@@ -136,8 +317,6 @@ next-round-ai/
 │       ├── tsconfig.json
 │       └── package.json
 │
-├── packages/
-│
 ├── turbo.json
 ├── pnpm-workspace.yaml
 └── README.md
@@ -145,141 +324,120 @@ next-round-ai/
 
 ---
 
+# Dashboard Route Architecture
+
+Implemented routes:
+
+```txt
+/dashboard
+/dashboard/interviews
+/dashboard/interviews/session
+/dashboard/coding
+/dashboard/feedback
+/dashboard/resume
+/dashboard/settings
+```
+
+---
+
+# Authentication Architecture
+
+Implemented using:
+
+* Redux Toolkit
+* React Redux
+* Protected Route Layouts
+* localStorage session persistence
+
+Features:
+
+* centralized auth state
+* persistent login
+* protected dashboard routes
+* logout handling
+* Redux auth slice
+* scalable auth architecture
+
+---
+
+# Redux Architecture
+
+Implemented:
+
+* Redux Toolkit Store
+* Typed Redux Hooks
+* Centralized Auth Slice
+* Persistent Authentication State
+* Provider-Based Store Architecture
+
+Structure:
+
+```txt
+stores/
+├── features/
+│   └── auth/
+│       └── auth-slice.ts
+│
+├── hooks.ts
+├── provider.tsx
+└── store.ts
+```
+
+---
+
+# Dashboard Architecture
+
+The dashboard follows:
+
+```txt
+Application Shell Architecture
+```
+
+Implemented:
+
+* fixed sidebar
+* sticky topbar
+* responsive navigation
+* layout composition
+* reusable dashboard widgets
+* analytics visualization
+* mobile dashboard shell
+
+---
+
+# UI System Architecture
+
+Reusable UI primitives:
+
+* Button
+* Container
+* Cards
+* Dashboard Widgets
+* Navigation Systems
+* Feedback Components
+* Chart Components
+* Upload Components
+
+---
+
 # Landing Page Architecture
 
-Current homepage structure:
+Homepage structure:
 
 ```tsx
 <>
   <Navbar />
   <HeroSection />
   <FeaturesSection />
+  <DashboardPreviewSection />
   <PricingSection />
   <Footer />
 </>
 ```
 
-This follows modern SaaS product landing architecture.
-
 ---
 
-# Implemented Components
-
-## Shared Components
-
-### Container
-Reusable responsive layout wrapper.
-
-Features:
-- centralized layout spacing
-- responsive padding
-- max-width management
-
----
-
-### Button Component
-
-Reusable variant-based button system.
-
-Current variants:
-- primary
-- secondary
-
-Features:
-- centralized styling
-- reusable UI logic
-- scalable design system direction
-
----
-
-# Navbar System
-
-Implemented:
-- responsive navbar
-- modular navigation architecture
-- reusable navigation links
-- mobile menu placeholder
-- sticky glassmorphism navbar
-- premium SaaS navigation styling
-
-Architecture:
-
-```txt
-components/common/navbar/
-```
-
-Contains:
-- navbar.tsx
-- nav-links.tsx
-- mobile-menu.tsx
-
----
-
-# Hero Section
-
-Implemented:
-- responsive typography
-- gradient glow effects
-- grid overlay background
-- AI SaaS visual design
-- premium landing layout
-- mock interview preview UI
-- floating information cards
-- CTA section
-- statistics section
-
-Key UI concepts:
-- glassmorphism
-- blur gradients
-- visual depth
-- responsive layout grids
-- SaaS hero architecture
-
----
-
-# Features Section
-
-Implemented:
-- modular card architecture
-- reusable feature cards
-- responsive feature grid
-- icon-driven UI
-- hover animations
-- scalable section structure
-
-Architecture:
-- constants-driven rendering
-- reusable card system
-- Lucide icon integration
-
----
-
-# Pricing Section
-
-Implemented:
-- freemium SaaS pricing model
-- reusable pricing cards
-- highlighted premium plan
-- responsive pricing layout
-- scalable pricing architecture
-
-Current plans:
-- Free Plan
-- Pro Plan (Coming Soon)
-
----
-
-# Footer
-
-Implemented:
-- responsive footer layout
-- product/company/resources sections
-- reusable navigation links
-- SaaS-style footer structure
-
----
-
-# Responsive Design Strategy
+# Responsive Design System
 
 The project follows:
 
@@ -287,26 +445,16 @@ The project follows:
 Mobile-First Responsive Architecture
 ```
 
-Implemented concepts:
-- responsive typography scaling
-- responsive grid layouts
-- responsive spacing system
-- responsive flex layouts
-- mobile-safe CTA patterns
-- scalable layout containers
+Implemented:
 
----
-
-# UI/UX Design Direction
-
-Current design language:
-- premium AI SaaS aesthetic
-- dark modern interface
-- subtle glow effects
-- clean typography hierarchy
-- minimalistic layout approach
-- glassmorphism styling
-- performance-friendly visual effects
+* responsive typography
+* responsive dashboards
+* responsive sidebar navigation
+* collapsible mobile menu
+* adaptive layout grids
+* responsive cards
+* responsive charts
+* mobile SaaS navigation
 
 ---
 
@@ -314,47 +462,324 @@ Current design language:
 
 ## 1. Modular Architecture
 
-Components are separated by:
-- responsibility
-- feature
-- reusability
+Components separated by:
+
+* responsibility
+* feature
+* domain
+* reusability
 
 ---
 
-## 2. Reusable UI Systems
+## 2. Feature-Driven Structure
 
-Reusable UI primitives:
-- Button
-- Container
-- Cards
-- Navigation
+Features organized independently:
+
+* auth
+* dashboard
+* analytics
+* interviews
+* feedback
+* coding
+* resume
+
+Benefits:
+
+* scalability
+* maintainability
+* enterprise architecture
+* easier feature ownership
 
 ---
 
-## 3. Constants-Driven Rendering
+## 3. Component Composition
 
-Data is separated from UI:
+Pages act as orchestrators while reusable components manage UI logic.
+
+Benefits:
+
+* scalable UI architecture
+* maintainability
+* easier testing
+* cleaner debugging
+
+---
+
+## 4. Constants-Driven Rendering
+
+Data separated from UI logic.
+
+Benefits:
+
+* easier API integration
+* cleaner components
+* scalable rendering systems
+
+---
+
+## 5. Centralized State Management
+
+Redux Toolkit architecture implemented for:
+
+* authentication state
+* persistent session management
+* scalable future dashboard state
+* future AI workflow state management
+
+---
+
+# Frontend Engineering Concepts Implemented
+
+* Monorepo Architecture
+* Redux Toolkit Architecture
+* Protected Route Systems
+* Persistent Authentication
+* Nested Routing
+* Layout Composition
+* Application Shell Architecture
+* Dynamic Workflow Routing
+* Multi-Step Interactive Workflow
+* Responsive Dashboard Systems
+* Data Visualization Architecture
+* Reusable UI Systems
+* SaaS Dashboard Architecture
+* Domain-Driven Frontend Structure
+* Mobile-First Responsive Design
+* Component Composition
+* Dynamic Question Workflow
+* Feature-Based Architecture
+
+---
+
+# Analytics Visualization System
+
+Implemented using:
+
+* Recharts
+* ResponsiveContainer
+* AreaChart
+* BarChart
+
+Features:
+
+* interview performance trends
+* weekly activity tracking
+* readiness visualization
+* responsive chart architecture
+
+---
+
+# AI Interview Workflow Architecture
+
+Implemented:
+
+* dynamic question progression
+* timer-based interviews
+* multi-step workflows
+* interview completion handling
+* feedback generation flow
+* scalable interview routing
+
+Current workflow:
 
 ```txt
-constants/
+Interview Selection
+   ↓
+Interview Session
+   ↓
+Dynamic Questions
+   ↓
+Answer Submission
+   ↓
+Interview Completion
+   ↓
+AI Feedback Report
 ```
-
-Benefits:
-- scalability
-- maintainability
-- easier API integration later
 
 ---
 
-## 4. Component Composition
+# Resume Analyzer Workflow
 
-Pages act as orchestrators instead of giant UI files.
+Implemented:
 
-Benefits:
-- maintainability
-- scalable frontend architecture
-- cleaner debugging
-- easier collaboration
+* resume upload system
+* ATS score cards
+* keyword match scoring
+* AI suggestions UI
+* upload workflow architecture
+
+Future direction:
+
+* real PDF parsing
+* AI resume analysis
+* keyword optimization engine
+* resume improvement generation
+
+---
+
+# Current Design Language
+
+The project follows:
+
+* premium AI SaaS aesthetics
+* dark modern interface
+* glassmorphism effects
+* gradient glow systems
+* clean typography hierarchy
+* dashboard-focused UX
+* performance-friendly visual effects
+* responsive layout grids
+
+---
+
+# Current Engineering Status
+
+The project has evolved from:
+
+```txt
+Landing Page UI
+```
+
+to:
+
+```txt
+Interactive AI SaaS Frontend Application
+```
+
+---
+
+# Current Features Completed
+
+## Landing Page
+
+* Responsive Navbar
+* Mobile Navigation
+* Hero Section
+* Features Section
+* Dashboard Preview
+* Pricing Section
+* Footer
+* Smooth Scroll Navigation
+
+---
+
+## Authentication
+
+* Login System
+* Signup System
+* Redux Authentication
+* Persistent Login
+* Logout Functionality
+* Protected Routes
+
+---
+
+## Dashboard
+
+* Dashboard Shell
+* Sidebar Navigation
+* Sticky Topbar
+* Analytics Grid
+* Chart Visualization
+* Interview History
+* Feedback Summary
+
+---
+
+## Coding Module
+
+* Coding Stats
+* Problem Cards
+* Progress UI
+* Difficulty Badges
+
+---
+
+## Interview Module
+
+* Interview Categories
+* Dynamic Session Routing
+* Question Progression
+* Timer System
+* Multi-Step Workflow
+* Interview Completion Flow
+
+---
+
+## Feedback Module
+
+* Technical Scores
+* Communication Scores
+* AI Readiness Scores
+* Strength Analysis
+* Improvement Suggestions
+
+---
+
+## Resume Analyzer
+
+* Resume Upload
+* ATS Analysis UI
+* Resume Strength Scores
+* AI Suggestions
+
+---
+
+## Analytics
+
+* Performance Charts
+* Weekly Activity Charts
+* Dashboard Visualization
+
+---
+
+# Upcoming Features
+
+## Frontend
+
+* API Service Layer
+* Real Backend Integration
+* Theme System
+* Notification System
+* Dashboard Search
+* Advanced Filters
+* Real-Time State Updates
+* Form Validation Layer
+* Loading Skeleton Systems
+
+---
+
+## Backend
+
+* Node.js Backend
+* Express APIs
+* Authentication APIs
+* Interview APIs
+* Resume APIs
+* Analytics APIs
+* User Progress APIs
+
+---
+
+## AI Features
+
+* AI Question Generation
+* Voice-Based Interviews
+* Real AI Feedback Engine
+* AI Resume Parsing
+* Communication Analysis
+* AI Scoring Engine
+* Adaptive Interview Difficulty
+
+---
+
+## Testing & DevOps
+
+* Jest
+* React Testing Library
+* Cypress
+* CI/CD Pipelines
+* Deployment Workflows
 
 ---
 
@@ -362,116 +787,59 @@ Benefits:
 
 ## Ecosystem Stability
 
-Initial compatibility issues occurred with:
-- Next.js 16
-- Tailwind CSS v4
-- Turbopack
-- shadcn ecosystem
-
-Final stable stack:
+Stable stack selected after compatibility testing:
 
 ```txt
 Next.js 15 + React 18 + Tailwind CSS v3
 ```
 
+This avoids:
+
+* Tailwind v4 ecosystem instability
+* Turbopack compatibility issues
+* shadcn ecosystem conflicts
+
 ---
 
-## ESM vs CommonJS Issue
+## ESM vs CommonJS Fix
 
 Issue:
+
 ```txt
 module is not defined in ES module scope
 ```
 
 Fix:
+
 ```txt
 postcss.config.js → postcss.config.cjs
 ```
 
 ---
 
-## Monorepo Dependency Management
+## Component vs Route Separation
 
-Dependencies should primarily be installed inside:
+Important architecture rule:
 
 ```txt
-apps/web
+app/ → routes/pages/layouts
+components/ → reusable UI components
 ```
 
-instead of always installing at workspace root.
-
 ---
 
-# Current Features Completed
+# Long-Term Product Vision
 
-## Landing Page
-- Responsive Navbar
-- Premium Hero Section
-- Features Section
-- Pricing Section
-- Footer
+Future roadmap:
 
----
-
-## UI System
-- Reusable Button Component
-- Layout Container System
-- Card-Based Architecture
-- Responsive Typography
-- Responsive Spacing System
-
----
-
-## Frontend Engineering
-- Modular Architecture
-- Feature-Based Structure
-- Constants-Driven Rendering
-- Component Composition
-- Responsive Design System
-
----
-
-# Upcoming Features
-
-## Frontend
-- Dashboard Layout
-- Sidebar Navigation
-- Authentication Pages
-- Protected Routes
-- Theme System
-- Testimonials Section
-- FAQ Section
-
----
-
-## Backend
-- Authentication APIs
-- Interview Session APIs
-- AI Workflow APIs
-- User Analytics
-- Progress Tracking
-
----
-
-## AI Features
-- AI Mock Interviewer
-- Resume Analysis
-- AI Feedback Engine
-- Communication Analysis
-- Question Generation
-- AI Scoring System
-
----
-
-# Long-Term Engineering Goals
-
-- production-grade SaaS architecture
-- scalable frontend system design
-- reusable UI component library
-- AI-powered interview workflows
-- optimized developer experience
-- ATS-worthy engineering practices
-- real-world frontend architecture
+* production-grade AI SaaS ecosystem
+* real AI interview engine
+* scalable backend architecture
+* analytics-driven interview preparation
+* AI resume optimization
+* voice interview workflows
+* admin dashboard systems
+* enterprise-grade frontend architecture
 
 ---
 
@@ -505,4 +873,4 @@ cd apps/web
 
 Prashant Kumar
 
-Frontend Engineer | React.js | TypeScript | Next.js
+Frontend Engineer | React.js | Next.js | TypeScript | SaaS Frontend Architecture
